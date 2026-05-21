@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply font-sans antialiased text-slate-100;
+  background-color: #070b12;
+}
+
+/* Markdown in news panel */
+.prose-agent a {
+  @apply text-cyan-400 underline underline-offset-2 hover:text-cyan-300;
+}
+.prose-agent h1,
+.prose-agent h2,
+.prose-agent h3 {
+  @apply font-semibold text-white mt-4 mb-2;
+}
+.prose-agent p,
+.prose-agent li {
+  @apply text-slate-300 leading-relaxed;
+}
+.prose-agent ul {
+  @apply list-disc pl-5 space-y-1;
+}
