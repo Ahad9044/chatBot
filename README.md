@@ -16,7 +16,7 @@ You do **not** need Docker. You run two processes: one for Python, one for React
 3. **API keys** are entered in the React sidebar by each user and sent with each request to the local Python server (not stored in server `.env`).
 4. **Conversation history** is saved in the browser (`localStorage`, per use case) and sent with each chat request so the model keeps context. Use **Clear chat** to reset.
 
----
+--
 
 ## Prerequisites
 
